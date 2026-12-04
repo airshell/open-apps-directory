@@ -1,0 +1,68 @@
+kind: project
+name: MelegaSwapV2
+slug: melegaswap-v2
+addedAt: 2026-12-04
+description: Browser-based decentralized exchange frontend and SDK workspace for BNB Chain.
+category: finance
+tags:
+  - blockchain
+  - defi
+stack: react
+platforms:
+  - web
+projectType: real-app
+repoUrl: https://github.com/meleganza/MelegaSwapV2
+links:
+  github: https://github.com/meleganza/MelegaSwapV2
+  website: https://www.melega.finance/
+distribution:
+  channels:
+    - type: website
+      platform: web
+      label: Melega DEX
+      url: https://www.melega.finance/
+      verified: true
+source:
+  type: manual
+  owner: meleganza
+  repo: MelegaSwapV2
+  url: https://github.com/meleganza/MelegaSwapV2
+health:
+  status: active
+  maturity: useful
+  tier: experimental
+  visibility: keep
+  cleanupCandidate: false
+  staleReason: null
+  confidence: high
+  reasons:
+    - Recent repository activity
+    - Clear license found
+github:
+  repository:
+    full_name: meleganza/MelegaSwapV2
+    stargazers_count: 4
+    forks_count: 3
+    open_issues_count: 34
+    language: TypeScript
+    pushed_at: 2026-11-26T19:07:00Z
+    updated_at: 2026-11-07T08:58:17Z
+    archived: false
+    disabled: false
+    default_branch: main
+    license:
+      spdx_id: GPL-3.0
+      name: GPL-3.0
+    topics:
+      - amm
+      - bnb-chain
+      - decentralized-exchange
+      - defi
+      - melega
+      - melegaswap
+      - typescript
+      - web3
+  homepage: https://www.melega.finance/
+  sync:
+    syncedAt: 2026-12-04T06:21:50.999Z
+    source: api
